@@ -1,0 +1,18 @@
+.page-container {
+  position: relative;
+  padding: 4rem 2rem;
+  min-height: 100vh;
+  z-index: 1;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #00ffea;
+  backdrop-filter: blur(2px);
+  text-align: center;
+}
+
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}

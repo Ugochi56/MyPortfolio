@@ -1,0 +1,115 @@
+.contact-form-container {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: rgba(0,0,0,0.7);
+  border: 1px solid #00ffea;
+  border-radius: 10px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.contact-form-container .rotating-lines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  pointer-events: none;
+}
+
+.contact-form-container .rotating-lines span {
+  position: absolute;
+  display: block;
+  width: 200%;
+  height: 200%;
+  border: 1px solid transparent;
+  border-top: 1px solid #00ffea;
+  border-right: 1px solid #ff007f;
+  border-radius: 50%;
+  animation: rotate 8s linear infinite;
+  top: -50%;
+  left: -50%;
+  opacity: 0.2;
+}
+
+.contact-form-container .rotating-lines span:nth-child(2) {
+  animation-duration: 12s;
+  border-top-color: #ff007f;
+  border-right-color: #00ffea;
+}
+
+.contact-form-container .rotating-lines span:nth-child(3) {
+  animation-duration: 16s;
+  border-top-color: #00ffea;
+  border-right-color: #ff007f;
+}
+
+.contact-form-container .rotating-lines span:nth-child(4) {
+  animation-duration: 20s;
+  border-top-color: #ff007f;
+  border-right-color: #00ffea;
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.contact-form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  z-index: 2;
+}
+
+.contact-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #00ffea;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: transparent;
+  border: 1px solid #00ffea;
+  border-radius: 5px;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  color: #00ffea;
+  font-size: 1rem;
+  outline: none;
+  resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ff007f;
+  box-shadow: 0 0 10px #00ffea, 0 0 20px #ff007f;
+}
+
+.contact-form button {
+  padding: 0.8rem;
+  border: 1px solid #00ffea;
+  background: transparent;
+  color: #00ffea;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #00ffea;
+  color: #0d0d0d;
+  box-shadow: 0 0 10px #00ffea, 0 0 20px #ff007f;
+}
+
+.success-msg {
+  color: #00ffea;
+  margin-top: 1rem;
+  text-align: center;
+  font-weight: bold;
+}
