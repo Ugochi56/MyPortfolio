@@ -24,6 +24,29 @@
   margin-bottom: 1rem;
 }
 
+.tags-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tag {
+  background-color: rgba(0, 255, 234, 0.1);
+  border: 1px solid #00ffea;
+  color: #00ffea;
+  padding: 0.2rem 0.5rem;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.tag:hover {
+  background-color: rgba(0, 255, 234, 0.3);
+}
+
 .project-card a {
   color: #ff007f;
   text-decoration: none;
