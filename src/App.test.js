@@ -1,8 +1,11 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+// Mock canvas getContext
+HTMLCanvasElement.prototype.getContext = jest.fn();
+
+test('renders portfolio welcome message', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
+  const linkElement = screen.getByText(/Welcome to My Cybersecurity Portfolio/i);
   expect(linkElement).toBeInTheDocument();
 });
